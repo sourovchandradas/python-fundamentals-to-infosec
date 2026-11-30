@@ -195,19 +195,19 @@ File naming convention: Use descriptive, lowercase names with underscores (e.g.,
 9. Use `sort()` to order list alphabetically permanently and print.
 10. Use `sort(reverse=True)` to order list in reverse alphabetical order permanently and print.
 
-* **Solution:** [Exercise 3-09: Dinner Guests](labs/3-09.dinner_guests.py)
+* **Solution:** [Exercise 3-09: Seeing the World](labs/3-09.seeing_the_world.py)
 
 ### Exercise 3-10: Dinner Guests
 
 Use `len()` to print a message stating the number of guests invited in Exercises 3-4 through 3-7.
 
-* **Solution:** [Exercise 3-10: Every Function](labs/3-10.every_function.py)
+* **Solution:** [Exercise 3-10: Every Function](labs/3-10.dinner_guests.py)
 
 ### Exercise 3-11: Every Function
 
 Create a list of items (e.g., rivers, countries, languages) and write a program using every function/method introduced in this chapter (`append()`, `insert()`, `del`, `pop()`, `remove()`, `sort()`, `sorted()`, `reverse()`, `len()`).
 
-* **Solution:** [Exercise 3-11: Seeing the World](labs/3-11.seeing_the_world.py)
+* **Solution:** [Exercise 3-11: Seeing the World](labs/3-11.every_function.py)
 
 ---
 
