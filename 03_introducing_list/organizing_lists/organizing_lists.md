@@ -195,7 +195,7 @@ File naming convention: Use descriptive, lowercase names with underscores (e.g.,
 9. Use `sort()` to order list alphabetically permanently and print.
 10. Use `sort(reverse=True)` to order list in reverse alphabetical order permanently and print.
 
-* **Solution:** [Exercise 3-19: Dinner Guests](labs/dinner_guests.py)
+* **Solution:** [Exercise 3-09: Dinner Guests](labs/dinner_guests.py)
 
 ### Exercise 3-10: Dinner Guests
 
