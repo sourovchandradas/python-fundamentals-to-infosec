@@ -152,6 +152,63 @@ IndexError: list index out of range
 
 ## Common Mistakes
 
+### 1. Assuming Indexing Starts at 1 (Off-by-One Error)
+New programmers often try to access the first element using index `1` or the last element using `len(list)`.
+
+```python
+countries = ['india', 'sweden', 'canada', 'morocco']
+
+# Incorrect: Skips 'india' and points to 'sweden'
+print(countries[1])
+
+# Incorrect: Raises IndexError (valid indices are 0 to 3)
+print(countries[4])
+
+# Correct: Use 0 for the first item and -1 for the last item
+print(countries[0])
+print(countries[-1])
+```
+
+### 2. Using Parentheses `()` Instead of Square Brackets `[]`
+
+Using parentheses when defining or indexing a list creates a `tuple` or triggers a `TypeError` because Python interprets parentheses after a variable name as a function call.
+
+```python
+countries = ['india', 'sweden', 'canada', 'morocco']
+
+# Incorrect: TypeError: 'list' object is not callable
+print(countries(0))
+
+# Correct: Always use square brackets for indexing
+print(countries[0])
+```
+
+### 3. Calling String Methods on the Entire List
+
+String methods like `.title()` or `.upper()` work on individual string elements, not on the list object itself.
+
+```python
+countries = ['india', 'sweden', 'canada', 'morocco']
+
+# Incorrect: AttributeError: 'list' object has no attribute 'title'
+print(countries.title())
+
+# Correct: Access a specific element first, then apply the method
+print(countries[0].title())
+```
+
+### 4. Forgetting Quotes Around String Elements
+
+Omitting quotation marks around text items causes Python to treat them as undefined variable names.
+
+```python
+# Incorrect: NameError: name 'india' is not defined
+countries = [india, sweden]
+
+# Correct: Wrap string elements in single or double quotes
+countries = ['india', 'sweden']
+```
+
 ---
 
 ## Exercises
