@@ -18,7 +18,11 @@ This guide covers:
 2. [Sorting Temporarily with sorted()](#sorting-temporarily-with-sorted)
 3. [Reversing a List with reverse()](#reversing-a-list-with-reverse)
 4. [Finding List Length with len()](#finding-list-length-with-len)
-5. [Exercises](#exercises)
+5. [Common Mistakes](#common-mistakes)
+6. [Exercises](#exercises)
+7. [Quick References](#quick-references)
+8. [Related Topics](#related-topics)
+9. [Additional Resources](#additiona-resources)
 
 ---
 
@@ -39,7 +43,6 @@ print(cities)
 
 ```
 ['california', 'delhi', 'paris', 'sydney']
-
 ```
 
 ### Reverse Alphabetical Sorting
@@ -50,14 +53,12 @@ You can sort in reverse alphabetical order by passing `reverse=True` as an argum
 cities = ['sydney', 'delhi', 'paris', 'california']
 cities.sort(reverse=True)
 print(cities)
-
 ```
 
 **Output:**
 
 ```
 ['sydney', 'paris', 'delhi', 'california']
-
 ```
 
 ### Capitalization Sensitivity
@@ -83,7 +84,6 @@ print(sorted(cities))
 
 print("\nHere is the original list again:")
 print(cities)
-
 ```
 
 **Output:**
@@ -97,7 +97,6 @@ Here is the sorted list:
 
 Here is the original list again:
 ['sydney', 'delhi', 'paris', 'california']
-
 ```
 
 ### Temporary Reverse Sorting
@@ -106,14 +105,12 @@ Pass `reverse=True` to `sorted()` to temporarily display reverse alphabetical or
 
 ```python
 print(sorted(cities, reverse=True))
-
 ```
 
 **Output:**
 
 ```
 ['sydney', 'paris', 'delhi', 'california']
-
 ```
 
 ---
@@ -128,14 +125,12 @@ The `reverse()` method flips the positions of elements in a list permanently. It
 cities = ['sydney', 'delhi', 'paris', 'california']
 cities.reverse()
 print(cities)
-
 ```
 
 **Output:**
 
 ```
 ['california', 'paris', 'delhi', 'sydney']
-
 ```
 
 ### Restoring Original Order
@@ -145,13 +140,11 @@ To revert back to the original order, call `reverse()` a second time on the same
 ```python
 cities.reverse()
 print(cities)
-
 ```
 
 **Output:**
 ```
 ['sydney', 'delhi', 'paris', 'california']
-
 ```
 
 ---
@@ -165,14 +158,12 @@ Use the `len()` function to count the total number of items in a list:
 ```python
 cities = ['sydney', 'delhi', 'paris', 'california']
 print(len(cities))
-
 ```
 
 **Output:**
 
 ```
 4
-
 ```
 
 > **Note:** Python counts items starting with one (1-based counting) when determining list length, avoiding off-by-one errors.
@@ -200,13 +191,19 @@ File naming convention: Use descriptive, lowercase names with underscores (e.g.,
 9. Use `sort()` to order list alphabetically permanently and print.
 10. Use `sort(reverse=True)` to order list in reverse alphabetical order permanently and print.
 
+* **Solution:** [Exercise 3-9: Seeing the World](labs/seeing_the_world.py)
+
 ### Exercise 3-10: Dinner Guests
 
 Use `len()` to print a message stating the number of guests invited in Exercises 3-4 through 3-7.
 
+* **Solution:** [Exercise 3-10: Dinner Guests](labs/dinner_guests.py)
+
 ### Exercise 3-11: Every Function
 
 Create a list of items (e.g., rivers, countries, languages) and write a program using every function/method introduced in this chapter (`append()`, `insert()`, `del`, `pop()`, `remove()`, `sort()`, `sorted()`, `reverse()`, `len()`).
+
+* **Solution:** [Exercise 3-11: Every Function](labs/every_function.py)
 
 ---
 
@@ -235,7 +232,8 @@ Create a list of items (e.g., rivers, countries, languages) and write a program 
 
 * [Python Official Documentation: Data Structures](https://docs.python.org/3/tutorial/datastructures.html)
 * [Real Python: Python Lists and Tuples](https://realpython.com/python-lists-tuples/)
+* **Python Crash Course by Eric Matthes**
 
 ---
 
-*Last Updated: 7th September,2026*
+*Last Updated : November 30, 2026*
