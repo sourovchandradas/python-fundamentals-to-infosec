@@ -174,6 +174,10 @@ The `len()` function is essential when tracking items dynamically, such as count
 
 ---
 
+## Common Mistakes
+
+---
+
 ## Exercises
 
 File naming convention: Use descriptive, lowercase names with underscores (e.g., `seeing_the_world.py`).
