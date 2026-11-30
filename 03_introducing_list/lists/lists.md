@@ -20,8 +20,11 @@ This guide covers:
 3. [Index Positions Start at 0, Not 1](#index-positions-start-at-0-not-1)
 4. [Using Individual Values from a List](#using-individual-values-from-a-list)
 5. [Avoiding Index Errors](#avoiding-index-errors)
-6. [Exercises](#exercises)
-7. [Quick Reference](#quick-reference)
+6. [Common Mistakes](#common-mistakes)
+7. [Exercises](#exercises)
+8. [Quick Reference](#quick-reference)
+9. [Related Topics](#related-topics)
+10. [Additional Resources](#additional-resources)
 
 ---
 
@@ -147,6 +150,10 @@ IndexError: list index out of range
 
 ---
 
+## Common Mistakes
+
+---
+
 ## Exercises
 
 File naming convention: Use descriptive, lowercase names with underscores (e.g., `names.py`).
@@ -155,17 +162,25 @@ File naming convention: Use descriptive, lowercase names with underscores (e.g.,
 
 Store friends' names in a list `names`. Print each person's name by accessing each element individually.
 
+* **Solution:** [Exercise 3-1: Names](labs/names.py)
+
 ### Exercise 3-2: Greetings
 
 Send a personalized greeting message to each person using the `names` list.
+
+* **Solution:** [Exercise 3-2: Names](labs/greetings.py)
 
 ### Exercise 3-3: Your Own List
 
 Create a list of preferred modes of transportation and print statements about them.
 
+* **Solution:** [Exercise 3-3: Names](labs/your_own_list.py)
+
 ### Exercise 3-4: Intentional Error
 
 Modify an index in a program to intentionally trigger an `IndexError`, then correct it.
+
+* **Solution:** [Exercise 3-4: Names](labs/international_error.py)
 
 ---
 
@@ -183,8 +198,9 @@ Modify an index in a program to intentionally trigger an `IndexError`, then corr
 
 ## Related Topics
 
-* [Modifying Elements](../modifying_elements/modifying_elements.md) - Adding, inserting, and deleting list items
-* [Organizing Lists](../organizing_lists/organizing_lists.md) - Sorting, reversing, and counting elements
+* [Modifying Elements](../modifying_elements/modifying_elements.md)
+* [Organizing Lists](../organizing_lists/organizing_lists.md)
+* [Making Numerical Lists](../../04_working_with_lists/making_numerical_lists/making_numerical_lists.md)
 
 ---
 
@@ -192,7 +208,8 @@ Modify an index in a program to intentionally trigger an `IndexError`, then corr
 
 * [Python Official Documentation: Data Structures](https://docs.python.org/3/tutorial/datastructures.html)
 * [Real Python: Lists in Python](https://realpython.com/python-lists-tuples/)
+* **Python Crash Course by Eric Matthes**
 
 ---
 
-*Last Updated: 05 September,2026*
+*Last Updated: November 30 ,2026*
