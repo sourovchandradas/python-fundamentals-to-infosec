@@ -226,9 +226,9 @@ Create a list of items (e.g., rivers, countries, languages) and write a program 
 
 ## Related Topics
 
-* [Introducing Lists](../lists/lists.md) - List creation, indexing, and access
-* [Modifying Lists](../modifying_elements/modifying_elements.md) - Adding, inserting, and removing items
-* [Working with Lists](../working_with_lists/working_with_lists.md) - Looping and numerical lists
+* [Introducing Lists](../lists/lists.md)
+* [Modifying Lists](../modifying_elements/modifying_elements.md)
+* [Working with Lists](../working_with_lists/working_with_lists.md)
 
 ---
 
