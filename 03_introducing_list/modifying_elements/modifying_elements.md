@@ -166,9 +166,13 @@ File naming convention: Use descriptive, lowercase names with underscores (e.g.,
 
 Create an initial dinner invitation list and send invitations to each guest.
 
+* **Solution:** [Exercise 3-5: Guest List](labs/3-05.guest_list.py)
+
 ### Exercise 3-6: Changing Guest List
 
 Replace an unavailable guest with a new guest and re-issue invitations.
+
+* **Solution:** [Exercise 3-6: Changing Guest List](labs/3-05.changing_guest_list.py)
 
 ### Exercise 3-7: More Guests
 
@@ -195,8 +199,8 @@ Use `pop()` to reduce the guest list to two people, notifying removed guests, an
 
 ## Related Topics
 
-* [Introducing Lists](../lists/lists.md) - Indexing, accessing, and individual elements
-* [Organizing Lists](../organizing_lists/organizing_lists.md) - Sorting, reversing, and counting elements
+* [Introducing Lists](../lists/lists.md)
+* [Organizing Lists](../organizing_lists/organizing_lists.md)
 
 ---
 
@@ -204,7 +208,8 @@ Use `pop()` to reduce the guest list to two people, notifying removed guests, an
 
 * [Python Official Documentation: Data Structures](https://docs.python.org/3/tutorial/datastructures.html)
 * [Real Python: Lists in Python](https://realpython.com/python-lists-tuples/)
+* **Python Crash Course by Eric Matthes**
 
 ---
 
-*Last Updated: 05 September,2026*
+*Last Updated: December 1 ,2026*
