@@ -1,4 +1,4 @@
-# Create an initial guest list
+# Exercice 3-10: Dinner Guests
 
 guests = ['virat kohli', 'leonel messi', 'novak djokovic', 'ms dhoni', 'sergio ramos', 'michael phelps']
 
