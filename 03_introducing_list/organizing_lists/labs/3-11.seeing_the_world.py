@@ -1,3 +1,5 @@
+# Exercise 3-11: Seeing the World
+
 # 1. Store locations in non-alphabetical order
 locations = ['delhi', 'mumbai', 'kolkata', 'chennai', 'bangalore']
 
