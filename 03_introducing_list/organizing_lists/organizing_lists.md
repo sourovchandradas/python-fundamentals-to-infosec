@@ -201,13 +201,13 @@ File naming convention: Use descriptive, lowercase names with underscores (e.g.,
 
 Use `len()` to print a message stating the number of guests invited in Exercises 3-4 through 3-7.
 
-* **Solution:** [Exercise 3-10: Every Function](labs/3-10.dinner_guests.py)
+* **Solution:** [Exercise 3-10: Dinner Guests](labs/3-10.dinner_guests.py)
 
 ### Exercise 3-11: Every Function
 
 Create a list of items (e.g., rivers, countries, languages) and write a program using every function/method introduced in this chapter (`append()`, `insert()`, `del`, `pop()`, `remove()`, `sort()`, `sorted()`, `reverse()`, `len()`).
 
-* **Solution:** [Exercise 3-11: Seeing the World](labs/3-11.every_function.py)
+* **Solution:** [Exercise 3-11: Every Function](labs/3-11.every_function.py)
 
 ---
 
