@@ -1,13 +1,15 @@
-# Import Restaurant class from restaurant.py
-from restaurant import Restaurant
+# Restaurant class definition
+class Restaurant:
+    def __init__(self, restaurant_name, cuisine_type):
 
-# Create a Restautarnt instance
-restaurant = Restaurant("Sultan Dine", "Kachi Biryani")
+        # Initialize restaurant attributes
+        self.restaurant_name = restaurant_name
+        self.cuisine_type = cuisine_type
 
-#Print attributes
-print(f"Restaurant Name: {restaurant.restaurant_name}")
-print(f"Cuisine Type: {restaurant.cuisine_type}")
+    # Display restaurant information
+    def describe_restaurant(self):
+        print(f"{self.restaurant_name} serves {self.cuisine_type}.")
 
-# Call methods
-restaurant.describe_restaurant()
-restaurant.open_restaurant()
+    # Show restaurant status
+    def open_restaurant(self):
+        print(f"{self.restaurant_name} is now open!")
