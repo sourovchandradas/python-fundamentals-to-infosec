@@ -1,14 +1,20 @@
-from Users import Users
+# User class definition
+class Users:
+    def __init__(self, first_name, last_name, age, department, city):
 
-user_01 = Users("John", "Doe", 30, "Engineering", "New York")
-user_02 = Users("Jane", "Smith", 25, "Marketing", "Los Angeles")
-user_03 = Users("Alice", "Johnson", 28, "Philosophy", "Chicago")
+        # Initialize User attributes
+        self.first_name = first_name
+        self.last_name = last_name
+        self.age = age
+        self.department = department
+        self.city = city
+    # Display user informatioin
+    def describe_user(self):
+        print(f"User: {self.first_name} {self.last_name}")
+        print(f"Age: {self.age}")
+        print(f"Department: {self.department}")
+        print(f"City: {self.city}")
 
-user_01.describe_user()
-user_01.greet_user()
-
-user_02.describe_user()
-user_02.greet_user()
-
-user_03.describe_user()
-user_03.greet_user()
+    # Greeting user
+    def greet_user(self):
+        print(f"Hello, {self.first_name} {self.last_name}!\n")
