@@ -7,7 +7,7 @@ glossary = {
     'loop': 'A structure used to repeat a block of code multiple times.',
     'dictionary': 'A collection of key-value pairs.',
     # Five new terms added below
-    'bolean': 'A data type that has one of two possible values: True or False.',
+    'boolean': 'A data type that has one of two possible values: True or False.',
     'tuple': 'An immutable, ordered collection of items.',
     'method': 'An action that Python can perform on a piece of data.',
     'slice': 'A specific group of items from a list or string.',
