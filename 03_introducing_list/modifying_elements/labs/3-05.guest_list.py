@@ -1,4 +1,6 @@
+# Exercise 3-4: Guest List
 # Create an initial guest list
+
 guests = ['virat kohli', 'leonel messi', 'cristiano ronaldo']
 
 # Send personalized invitations
