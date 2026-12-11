@@ -1,4 +1,4 @@
-# 3-3. Your Own List (your_own_list.py)
+# Exercise 3-3: Your Own List (your_own_list.py)
 # Stores preferred mode of transportation and print statements about them.
 
 transportation = ['Royal Enfield', 'Mercedes-Benz', 'Nissan', 'TATA']
