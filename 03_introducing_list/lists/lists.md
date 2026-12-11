@@ -219,25 +219,25 @@ File naming convention: Use descriptive, lowercase names with underscores (e.g.,
 
 Store friends' names in a list `names`. Print each person's name by accessing each element individually.
 
-* **Solution:** [Exercise 3-1: Names](labs/names.py)
+* **Solution:** [Exercise 3-1: Names](labs/3.1_names.py)
 
 ### Exercise 3-2: Greetings
 
 Send a personalized greeting message to each person using the `names` list.
 
-* **Solution:** [Exercise 3-2: Names](labs/greetings.py)
+* **Solution:** [Exercise 3-2: Names](labs/3.2_greetings.py)
 
 ### Exercise 3-3: Your Own List
 
 Create a list of preferred modes of transportation and print statements about them.
 
-* **Solution:** [Exercise 3-3: Names](labs/your_own_list.py)
+* **Solution:** [Exercise 3-3: Names](labs/3.3_your_own_list.py)
 
 ### Exercise 3-4: Intentional Error
 
 Modify an index in a program to intentionally trigger an `IndexError`, then correct it.
 
-* **Solution:** [Exercise 3-4: Names](labs/international_error.py)
+* **Solution:** [Exercise 3-4: Names](labs/3.4_international_error.py)
 
 ---
 
