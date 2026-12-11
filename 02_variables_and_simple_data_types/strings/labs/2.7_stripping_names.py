@@ -2,7 +2,7 @@
 
 person_name = "\t\nAnkita Modak\n\t"
 
-print("Orginal (with whitespace):")
+print("Original (with whitespace):")
 print(person_name)
 
 print("Using lstrip method :")
