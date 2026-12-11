@@ -139,6 +139,7 @@ print(cities)
 To revert back to the original order, call `reverse()` a second time on the same list:
 
 ```python
+cities = ['sydney', 'delhi', 'paris', 'california']
 cities.reverse()
 print(cities)
 ```
@@ -176,6 +177,11 @@ The `len()` function is essential when tracking items dynamically, such as count
 ---
 
 ## Common Mistakes
+
+* **Mixing up `sort()` and `sorted()`:** Using `sort()` changes your original list forever. If you still need the original order later, use `sorted()` instead.
+* **Printing `sort()` or `reverse()` directly:** Writing `print(cities.sort())` will just print `None`. You must sort the list on one line (`cities.sort()`), and then print it on the next line (`print(cities)`).
+* **Thinking `reverse()` sorts backwards alphabetically:** `reverse()` does *not* sort from Z to A. It simply flips the list's current order upside down.
+* **Mixing capital and lowercase letters:** Python sorts capital letters before lowercase ones (so `'Zebra'` comes before `'apple'`). Keep your text in lowercase when doing simple sorting.
 
 ---
 
@@ -241,4 +247,13 @@ Create a list of items (e.g., rivers, countries, languages) and write a program 
 
 ---
 
-*Last Updated : November 30, 2026*
+### Key Takeaways
+
+* **Permanent vs. Temporary sorting:** Use `list.sort()` to change the list order permanently, or `sorted(list)` to display it sorted without changing the original list.
+* **Sorting Z to A:** Add `reverse=True` inside `sort()` or `sorted()` whenever you want reverse alphabetical order.
+* **Flipping the order:** Use `list.reverse()` to permanently flip the physical order of your list. You can easily undo it by calling `reverse()` a second time.
+* **Counting items with `len()`:** Use `len(list)` to find out how many items are in a list. Unlike index positions, `len()` counts normally starting from 1.
+
+---
+
+*Last Updated : December 11, 2026*
