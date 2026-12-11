@@ -225,19 +225,19 @@ Store friends' names in a list `names`. Print each person's name by accessing ea
 
 Send a personalized greeting message to each person using the `names` list.
 
-* **Solution:** [Exercise 3-2: Names](labs/3.2_greetings.py)
+* **Solution:** [Exercise 3-2: Greetings](labs/3.2_greetings.py)
 
 ### Exercise 3-3: Your Own List
 
 Create a list of preferred modes of transportation and print statements about them.
 
-* **Solution:** [Exercise 3-3: Names](labs/3.3_your_own_list.py)
+* **Solution:** [Exercise 3-3: Your Own List](labs/3.3_your_own_list.py)
 
 ### Exercise 3-4: Intentional Error
 
 Modify an index in a program to intentionally trigger an `IndexError`, then correct it.
 
-* **Solution:** [Exercise 3-4: Names](labs/3.4_international_error.py)
+* **Solution:** [Exercise 3-4: Intentional Error](labs/3.4_international_error.py)
 
 ---
 
