@@ -102,8 +102,8 @@ File naming convention: Use descriptive, lowercase names with underscores (e.g.,
 
 ## Additional Resources
 
-* [Python Official Docs: Comments](https://www.google.com/search?q=https://docs.python.org/3/tutorial/introduction.html%23first-steps-towards-programming)
 * [PEP 8 Style Guide: Comments](https://www.google.com/search?q=https://peps.python.org/pep-0008/%23comments)
+* **Python Crash Course by Eric Matthes**
 
 ---
 
