@@ -17,10 +17,12 @@ This guide covers:
 1. [Modifying Elements in a List](#modifying-elements-in-a-list)
 2. [Adding Elements to a List](#adding-elements-to-a-list)
 3. [Removing Elements from a List](#removing-elements-from-a-list)
-4. [Exercises](#exercises)
-5. [Quick References](#quick-references)
-6. [Related Topics](#related-topics)
-7. [Additional Resources](#additional-resources)
+4. [Common Mistakes](#common-mistakes)
+5. [Exercises](#exercises)
+6. [Quick References](#quick-references)
+7. [Related Topics](#related-topics)
+8. [Additional Resources](#additional-resources)
+9. [key Takeaways](#key-takeaways)
 
 ---
 
@@ -158,6 +160,15 @@ The deepest part of the world's oceans is the Challenger Deep in the Mariana Tre
 
 ---
 
+### Common Mistakes
+
+* **Mixing up `del` and `pop()`:** If you use `del` to remove an item, it is gone forever and you cannot use it again. If you still want to print or save the removed item, use `pop()` instead.
+* **Thinking `remove()` deletes everything:** `remove()` only deletes the **first** matching item it finds. If the same word appears twice in your list, the second one will stay.
+* **Using the wrong index number:** Remember that Python starts counting at `0`, not `1`. Trying to modify or delete a position that doesn't exist (like `oceans[5]` in a 3-item list) will crash your code with an `IndexError`.
+* **Forgetting `remove()` needs an exact match:** If you try to remove a value that isn't in the list (or spell it wrong), Python will throw a `ValueError`.
+
+---
+
 ## Exercises
 
 File naming convention: Use descriptive, lowercase names with underscores (e.g., `guest_list.py`).
@@ -213,6 +224,17 @@ Use `pop()` to reduce the guest list to two people, notifying removed guests, an
 * [Python Official Documentation: Data Structures](https://docs.python.org/3/tutorial/datastructures.html)
 * [Real Python: Lists in Python](https://realpython.com/python-lists-tuples/)
 * **Python Crash Course by Eric Matthes**
+
+---
+
+### Key Takeaways
+
+* **Lists are flexible:** You can easily change, add, or remove items from a list anytime while your program is running.
+* **Two ways to add items:** Use `append()` to quickly add an item to the very end, or use `insert()` when you want to place it at a specific spot.
+* **Three ways to remove items:**
+* Use `del` when you know the position and never need the item again.
+* Use `pop()` when you want to remove an item *and* still use its value afterward.
+* Use `remove()` when you only know the item's value, not its position.
 
 ---
 
