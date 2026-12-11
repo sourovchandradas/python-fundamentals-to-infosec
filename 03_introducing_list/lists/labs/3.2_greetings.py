@@ -1,4 +1,4 @@
-# 3-2. Greetings (greetings.py)
+# Exercise 3-2: Greetings
 # Print a personalized greeting to each person in the list.
 
 names = ['Smith', 'Miller', 'Neesham', 'Stokes', 'Hardik']
