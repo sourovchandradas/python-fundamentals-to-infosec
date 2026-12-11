@@ -237,7 +237,7 @@ Create a list of preferred modes of transportation and print statements about th
 
 Modify an index in a program to intentionally trigger an `IndexError`, then correct it.
 
-* **Solution:** [Exercise 3-4: Intentional Error](labs/3.4_international_error.py)
+* **Solution:** [Exercise 3-4: Intentional Error](labs/3.4_intentional_error.py)
 
 ---
 
