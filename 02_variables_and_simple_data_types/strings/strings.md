@@ -467,7 +467,7 @@ Store a person's name with leading/trailing whitespace. Print the name with whit
 
 ---
 
-## Quick Reference
+## Quick References
 
 | Task | Example | Result |
 |------|---------|--------|
