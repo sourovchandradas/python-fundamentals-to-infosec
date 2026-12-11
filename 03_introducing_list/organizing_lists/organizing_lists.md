@@ -104,6 +104,7 @@ Here is the original list again:
 Pass `reverse=True` to `sorted()` to temporarily display reverse alphabetical order:
 
 ```python
+cities = ['sydney', 'delhi', 'paris', 'california']
 print(sorted(cities, reverse=True))
 ```
 
