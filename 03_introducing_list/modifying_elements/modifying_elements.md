@@ -18,7 +18,7 @@ This guide covers:
 2. [Adding Elements to a List](#adding-elements-to-a-list)
 3. [Removing Elements from a List](#removing-elements-from-a-list)
 4. [Exercises](#exercises)
-5. [Quick Reference](#quick-reference)
+5. [Quick References](#quick-references)
 6. [Related Topics](#related-topics)
 7. [Additional Resources](#additional-resources)
 
@@ -172,19 +172,23 @@ Create an initial dinner invitation list and send invitations to each guest.
 
 Replace an unavailable guest with a new guest and re-issue invitations.
 
-* **Solution:** [Exercise 3-6: Changing Guest List](labs/3-05.changing_guest_list.py)
+* **Solution:** [Exercise 3-6: Changing Guest List](labs/3-06.changing_guest_list.py)
 
 ### Exercise 3-7: More Guests
 
 Expand the list using `insert()` and `append()` to add three new guests after acquiring a larger table.
 
+* **Solution:** [Exercise 3-7: More Guests](labs/3-07.more_guests.py)
+
 ### Exercise 3-8: Shrinking Guest List
 
 Use `pop()` to reduce the guest list to two people, notifying removed guests, and clean up the list using `del`.
 
+* **Solution:** [Exercise 3-8: Shrinking Guest List](labs/3-08.shrinking_guest_list.py)
+
 ---
 
-## Quick Reference
+## Quick References
 
 | Operation / Method | Syntax | Description |
 | --- | --- | --- |
