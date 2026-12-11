@@ -23,6 +23,7 @@ This guide covers:
 7. [Quick References](#quick-references)
 8. [Related Topics](#related-topics)
 9. [Additional Resources](#additiona-resources)
+10. [Key Takeaways](#key-takeaways)
 
 ---
 
@@ -218,7 +219,7 @@ Create a list of items (e.g., rivers, countries, languages) and write a program 
 
 ---
 
-## Quick Reference
+## Quick References
 
 | Function / Method | Change Type | Description | Example |
 | --- | --- | --- | --- |
@@ -235,7 +236,7 @@ Create a list of items (e.g., rivers, countries, languages) and write a program 
 
 * [Introducing Lists](../lists/lists.md)
 * [Modifying Lists](../modifying_elements/modifying_elements.md)
-* [Working with Lists](../working_with_lists/working_with_lists.md)
+* [Working with Lists](../04_working_with_lists/working_with_lists.md)
 
 ---
 
@@ -247,7 +248,7 @@ Create a list of items (e.g., rivers, countries, languages) and write a program 
 
 ---
 
-### Key Takeaways
+## Key Takeaways
 
 * **Permanent vs. Temporary sorting:** Use `list.sort()` to change the list order permanently, or `sorted(list)` to display it sorted without changing the original list.
 * **Sorting Z to A:** Add `reverse=True` inside `sort()` or `sorted()` whenever you want reverse alphabetical order.
