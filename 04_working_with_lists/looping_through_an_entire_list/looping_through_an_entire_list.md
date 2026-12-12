@@ -2,7 +2,7 @@
 
 ## Overview
 
-You will often want to run through all entries in a list, performing the same task with each item. For example, in a game you might want to move every element on the screen by the same amount, or in a list of numbers you might want to perform statistical operations on every element. When you want to perform the same action with every item in a list, you can use Python’s `for` loop to manage these tasks internally without writing repetitive code.
+You will often want to run through all entries in a list, performing the same task with each item. When you want to perform the same action with every item in a list, you can use Python’s `for` loop to manage these tasks internally without writing repetitive code.
 
 This guide covers:
 - **Basic `for` Loop Syntax** - how to iterate through elements
