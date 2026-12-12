@@ -282,7 +282,7 @@ Think of at least three different animals that have a common characteristic. Sto
 
 * [Lists Overview](../../03_introducing_list/lists/lists.md)
 * [Modifying Elements](../../03_introducing_list/modifying_elements/modifying_elements.md)
-* [Numerical Lists](../making_numerical_list/making_numerical_lists.md)
+* [Numerical Lists](../making_numerical_lists/making_numerical_lists.md)
 
 ---
 
