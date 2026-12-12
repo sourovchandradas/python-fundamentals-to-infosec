@@ -235,6 +235,10 @@ SyntaxError: expected ':'
 
 ## Common Mistakes
 
+* **Forgetting the colon (`:`):** Leaving out the colon at the end of the `for` line (`for developer in developers`) will immediately crash your code with a `SyntaxError`.
+* **Forgetting to indent:** Python relies on spaces to know what belongs inside the loop. If the line right after `for` isn't indented, you will get an `IndentationError`.
+* **Forgetting to indent extra lines:** If your loop has two lines of code, but you only indent the first one, the second line won't repeat—it will only run once at the very end for the last item.
+* **Indenting code that belongs after the loop:** If you accidentally indent a final summary message (like `"All developers have been welcomed!"`), Python will print it over and over again for every single item in the list.
 
 ---
 
@@ -292,6 +296,12 @@ Think of at least three different animals that have a common characteristic. Sto
 
 ## Key Takeaways
 
+* **Automate repetitive tasks:** A `for` loop lets you run the exact same action on every item in a list without having to write the same code over and over.
+* **Use clear singular/plural names:** Pairing a singular variable with a plural list (like `for developer in developers:`) makes your code much easier to read and understand.
+* **Indentation controls the loop:** Every line indented under the `for` statement repeats for each item. The moment you stop indenting, the loop ends.
+* **Unindented code runs once:** Any code written after the loop without indentation will wait until the loop is completely finished, and then run just one time.
+
+
 ---
 
-*Last Updated: 7th September, 2026*
+*Last Updated: December 12, 2026*
