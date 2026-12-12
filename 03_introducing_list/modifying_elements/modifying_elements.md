@@ -1,4 +1,4 @@
-# Modifying, adding, and removing elements in Python
+# Modifying, Adding, and Removing Elements in Python
 
 ## Overview
 
