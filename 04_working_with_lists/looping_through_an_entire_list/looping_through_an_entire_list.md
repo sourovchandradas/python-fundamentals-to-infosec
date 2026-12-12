@@ -20,7 +20,12 @@ This guide covers:
 3. [Doing More Work Within a Loop](#doing-more-work-within-a-loop)
 4. [Doing Something After a Loop](#doing-something-after-a-loop)
 5. [Avoiding Indentation Errors](#avoiding-indentation-errors)
-6. [Exercises](#exercises)
+6. [Common Mistakes](#common-mistakes)
+7. [Exercises](#exercises)
+8. [Quick References](#quick-references)
+9. [Related Topics](#related-topics)
+10. [Additional Resources](#additional-resources)
+11. [Key Takeaways](#key-takeaways)
 
 ---
 
@@ -34,7 +39,6 @@ A `for` loop pulls each value from a list sequentially and stores it in a tempor
 developers = ['alice', 'bob', 'charlie', 'david']
 for developer in developers:
     print(developer)
-
 ```
 
 **Output:**
@@ -44,7 +48,6 @@ alice
 bob
 charlie
 david
-
 ```
 
 **How It Works:**
@@ -68,7 +71,6 @@ Using explicit plural and singular variable pairs makes your code readable and s
 developers = ['alice', 'bob', 'charlie','david']
 for developer in developers:
     print(developer)
-
 ```
 
 ---
@@ -99,7 +101,6 @@ Charlie, we are excited to have you on board!
 
 Hello, David! Welcome to the team.
 David, we are excited to have you on board!
-
 ```
 
 ---
@@ -115,7 +116,6 @@ for developer in developers:
     print(f"{developer.title()}, we are excited to have you on board!\n")
 
 print("All developers have been welcomed!")
-
 ```
 
 **Output:**
@@ -134,7 +134,6 @@ Hello, David! Welcome to the team.
 David, we are excited to have you on board!
 
 All developers have been welcomed!
-
 ```
 
 ---
@@ -151,7 +150,6 @@ Always indent the line following a `for` statement.
 developers = ['alice', 'bob', 'charlie', 'david']
 for developer in developers:
 print(developer)
-
 ```
 
 **Error Output:**
@@ -161,7 +159,6 @@ print(developer)
     print(developer)
     ^^^^^
 IndentationError: expected an indented block after 'for' statement on line 2
-
 ```
 
 ### 2. Forgetting to Indent Additional Lines
@@ -173,7 +170,6 @@ developers = ['alice', 'bob', 'charlie', 'david']
 for developer in developers:
     print(f"Hello, {developer.title()}! Welcome to the team.")
 print(f"{developer.title()}, we are excited to have you on board!\n")
-
 ```
 
 **Logical Error Output:**
@@ -184,7 +180,6 @@ Hello, Bob! Welcome to the team.
 Hello, Charlie! Welcome to the team.
 Hello, David! Welcome to the team.
 David, we are excited to have you on board!
-
 ```
 
 ### 3. Indenting Unnecessarily
@@ -194,7 +189,6 @@ Indenting code outside of a block raises an unexpected indent error.
 ```python
 message = "I love scripting in Python!"
     print(message)
-
 ```
 
 **Error Output:**
@@ -203,7 +197,6 @@ message = "I love scripting in Python!"
   File "for_loop.py", line 2
     print(message)
 IndentationError: unexpected indent
-
 ```
 
 ### 4. Indenting Unnecessarily After Loop
@@ -216,7 +209,6 @@ for developer in developers:
     print(f"Hello, {developer.title()}! Welcome to the team.")
     print(f"{developer.title()}, we are excited to have you on board!\n")
     print("All developers have been welcome to the team!")
-
 ```
 
 ### 5. Forgetting the Colon
@@ -237,8 +229,12 @@ for developer in developers
     for developer in developers
                                ^
 SyntaxError: expected ':'
-
 ```
+
+---
+
+## Common Mistakes
+
 
 ---
 
@@ -253,7 +249,7 @@ Think of at least three kinds of your favorite pizza. Store these pizza names in
 1. Modify your `for` loop to print a sentence using the name of the pizza.
 2. Add a line at the end of your program, outside the `for` loop, stating how much you like pizza.
 
-**Example script:** `favorite_pizzas.py`
+* **Solution:** [Exercise 4-1: Pizzas](labs/4-01.favorite_pizzas.py)
 
 ### Exercise 4-2: Animals
 
@@ -262,11 +258,11 @@ Think of at least three different animals that have a common characteristic. Sto
 1. Modify your program to print a statement about each animal.
 2. Add a line at the end of your program stating what these animals have in common.
 
-**Example script:** `animals.py`
+* **Solution:** [Exercise 4-2: Animals](labs/4-02.animals.py)
 
 ---
 
-## Quick Reference
+## Quick References
 
 | Concept | Syntax Example | Behavior |
 | --- | --- | --- |
@@ -280,9 +276,9 @@ Think of at least three different animals that have a common characteristic. Sto
 
 ## Related Topics
 
-* [Lists Overview](../../03_introducing_list/lists/lists.md) - Fundamentals of list data structures
-* [Modifying Elements](../../03_introducing_list/modifying_elements/modifying_elements.md) - Adding, modifying, and removing list items
-* [Numerical Lists](./numerical_lists.md) - Using `range()` and working with numbers in loops
+* [Lists Overview](../../03_introducing_list/lists/lists.md)
+* [Modifying Elements](../../03_introducing_list/modifying_elements/modifying_elements.md)
+* [Numerical Lists](./numerical_lists.md)
 
 ---
 
@@ -290,6 +286,11 @@ Think of at least three different animals that have a common characteristic. Sto
 
 * [Python Documentation: for Statements](https://www.google.com/search?q=https://docs.python.org/3/tutorial/controlflow.html%23for-statements)
 * [Real Python: Python "for" Loops](https://www.google.com/search?q=https://realpython.com/python-for-loop/)
+* **Python Crash Course by Eric Matthes**
+
+---
+
+## Key Takeaways
 
 ---
 
