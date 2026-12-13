@@ -17,8 +17,12 @@ This guide covers:
 1. [Slicing a List](#slicing-a-list)
 2. [Looping Through a Slice](#looping-through-a-slice)
 3. [Copying a List](#copying-a-list)
-4. [Exercises](#exercises)
-5. [Quick Reference](#quick-reference)
+4. [Common Mistakes](#common-mistakes)
+5. [Exercises](#exercises)
+6. [Quick References](#quick-references)
+7. [Related Topics](#related-topics)
+8. [Additional Topics](#additional-topics)
+9. [Key Takeaways](#key-takeaways)
 
 ---
 
@@ -204,6 +208,15 @@ My friend's favorite foods are:
 
 ---
 
+## Common Mistakes
+
+* **Copying a list without `[:]`:** Writing `friend_foods = my_foods` does *not* make a separate copy. Both variables point to the exact same list, so changing one changes both. Always use `my_foods[:]` to make an independent copy.
+* **Off-by-one errors:** Expecting `players[0:3]` to include the item at index `3`. Just like `range()`, slicing always stops one item *before* the second number (giving indices `0`, `1`, and `2`).
+* **Forgetting the colon (`:`):** Writing `players[3]` grabs only one single item at index `3`, whereas `players[:3]` grabs a slice of the first three items.
+* **Mixing up negative indexing and slicing:** `players[-3]` returns only the third-to-last item, while `players[-3:]` returns the last three items as a list.
+
+---
+
 ## Exercises
 
 File naming convention: Use descriptive, lowercase snake_case names (e.g., `slices.py`)
@@ -212,23 +225,23 @@ File naming convention: Use descriptive, lowercase snake_case names (e.g., `slic
 
 Using one of the programs written in this chapter, add code to the end to print the first three items, three middle items, and last three items using slices.
 
-**Example script:** `slices.py`
+* **Solution:** [Exercise 4-10: Slices](labs/4-10.slices.py)
 
 ### Exercise 4-11: My Pizzas, Your Pizzas
 
 Start with Exercise 4-1. Make a copy of the pizza list using `[:]`, append unique pizzas to each list, and print both lists using `for` loops to prove independence.
 
-**Example script:** `my_pizzas_your_pizzas.py`
+* **Solution:** [Exercise 4-11: My Pizzas, Your Pizzas](labs/4-11.my_pizzas_your_pizzas.py)
 
 ### Exercise 4-12: More Loops
 
 Choose a version of `foods.py` and write two `for` loops to print each list of foods cleanly instead of printing raw list structures.
 
-**Example script:** `more_loops.py`
+* **Solution:** [Exercise 4-12: More Loops](labs/4-12.more_loops.py)
 
 ---
 
-## Quick Reference
+## Quick References
 
 | Concept | Syntax Example | Behavior |
 | --- | --- | --- |
@@ -243,17 +256,27 @@ Choose a version of `foods.py` and write two `for` loops to print each list of f
 
 ## Related Topics
 
-* [Looping Through an Entire List](../looping_through_an_entire_list/looping_through_an_entire_list.md) - Iterating through list items with `for` loops
-* [Making Numerical Lists](../making_numerical_lists/making_numerical_lists.md) - Generating numerical ranges and statistical evaluations
-* [Tuples](../tuples/tuples.md) - Working with immutable list structures
+* [Looping Through an Entire List](../looping_through_an_entire_list/looping_through_an_entire_list.md)
+* [Making Numerical Lists](../making_numerical_lists/making_numerical_lists.md)
+* [Tuples](../tuples/tuples.md)
 
 ---
 
 ## Additional Resources
 
-* [Python Documentation: Common Sequence Operations](https://www.google.com/search?q=https://docs.python.org/3/library/stdtypes.html%23common-sequence-operations)
+* [Python Documentation](https://www.google.com/search?q=https://docs.python.org/3/library/stdtypes.html%23common-sequence-operations)
 * [Real Python: Python Lists and Slicing](https://www.google.com/search?q=https://realpython.com/python-lists-tuples/%23list-slicing)
+* **Python Crash Course by Eric Matthes**
 
 ---
 
-*Last Updated: 9th September, 2026*
+## Key Takeaways
+
+* **Grab parts of a list easily:** Slicing (`list[start:stop]`) lets you extract a specific group of items without changing the original list.
+* **Use shortcuts to save time:** Leave out the first number (`[:3]`) to start from the beginning, leave out the second number (`[2:]`) to go all the way to the end, or use negative numbers (`[-3:]`) to grab items from the back.
+* **Loop through only what you need:** You can put a slice right inside a `for` loop (like `for player in players[:3]:`) to work with just a small section of your list.
+* **Always use `[:]` to copy a list:** Slicing the entire list (`new_list = old_list[:]`) creates a true, independent copy so edits to one list won't accidentally change the other.
+
+---
+
+*Last Updated: December 13, 2026*
