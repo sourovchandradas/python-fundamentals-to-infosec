@@ -51,7 +51,7 @@ print(car == 'bmw')
 ```
 
 **Output:**
-```
+```text
 True
 ```
 
@@ -63,7 +63,7 @@ print(car == 'bmw')
 ```
 
 **Output:**
-```
+```text
 False
 ```
 
@@ -81,7 +81,7 @@ print(car == 'audi')
 ```
 
 **Output:**
-```
+```text
 False
 ```
 
@@ -94,7 +94,7 @@ print(car)
 ```
 
 **Output:**
-```
+```text
 True
 Audi
 ```
@@ -156,7 +156,7 @@ print(age == 18)
 ```
 
 **Output:**
-```
+```text
 True
 ```
 Testing if a numerical answer is incorrect:
@@ -193,7 +193,7 @@ print(age >= 21)
 ```
 
 **Output:**
-```
+```text
 True
 True
 False
@@ -222,7 +222,7 @@ age_0 >= 21 and age_1 >= 21
 ```
 
 **Output:**
-```
+```text
 False
 True
 ```
@@ -252,7 +252,7 @@ print(age_0 >= 21 or age_1 >= 21)
 ```
 
 **Output:**
-```
+```text
 True
 False
 ```
@@ -279,7 +279,7 @@ print('mushrooms' in requested_toppings)
 ```
 
 **Output:**
-```
+```text
 True
 False
 ```
@@ -330,6 +330,12 @@ Boolean flags provide an efficient way to monitor program states (such as whethe
 ---
 
 ## Common Mistakes
+
+* **Using `=` instead of `==`:** A single equal sign (`=`) assigns a value to a variable, while a double equal sign (`==`) checks if two values are equal. Writing `if car = 'bmw':` will crash your code with a `SyntaxError`.
+* **Forgetting case sensitivity:** Python treats `'Audi'` and `'audi'` as completely different values. If capitalization doesn't matter, always convert to lowercase first using `.lower()`.
+* **Mixing up `and` and `or`:** Use `and` when **every** condition must be `True`. Use `or` when **at least one** condition needs to be `True`.
+* **Spelling `True` and `False` in lowercase:** Boolean values in Python must always start with a capital letter (`True` and `False`). Writing `true` or `false` will cause a `NameError`.
+* **Forgetting quotes around strings in `in` checks:** Writing `if mushrooms in toppings:` looks for a variable named `mushrooms`, not the word `'mushrooms'`. Always put quotes around text values.
 
 ---
 
@@ -396,6 +402,16 @@ You don't have to limit your tests to 10. Write more tests and add them to `cond
 * [Python Documentation: Comparisons](https://www.google.com/search?q=https://docs.python.org/3/library/stdtypes.html%23comparisons)
 * [Real Python: Python Conditional Statements](https://www.google.com/search?q=https://realpython.com/python-conditional-statements/)
 * [GeeksforGeeks](https://www.geeksforgeeks.org/python/conditional-statements-in-python/)
+
+---
+
+## Key Takeaways
+
+* **Every test returns `True` or `False`:** Conditional tests are simple yes-or-no questions that help Python decide whether to run a block of code.
+* **Know your comparison tools:** Use `==` for equal, `!=` for not equal, and standard math symbols (`<`, `<=`, `>`, `>=`) for comparing numbers.
+* **Ignore capitalization with `.lower()`:** Converting text to lowercase before comparing ensures `'Audi'` and `'audi'` match, without changing the original variable.
+* **Combine tests with `and` / `or`:** Check multiple conditions at once to build smarter rules for your program.
+* **Check lists quickly with `in` and `not in`:** Easily verify whether an item exists (or is missing) inside a list before taking action.
 
 ---
 
