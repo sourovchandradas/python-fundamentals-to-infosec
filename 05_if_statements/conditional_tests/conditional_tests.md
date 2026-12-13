@@ -389,7 +389,7 @@ You don't have to limit your tests to 10. Write more tests and add them to `cond
 ## Related Topics
 
 * [Making Numerical Lists](../../04_working_with_lists/making_numerical_lists/making_numerical_lists.md)
-* [Tuples](../tuples/tuples.md)
+* [Tuples](../../04_working_with_lists/tuples/tuples.md)
 * [If Statements](../if_statements/if_statements.md)
 
 ---
@@ -398,7 +398,7 @@ You don't have to limit your tests to 10. Write more tests and add them to `cond
 
 * [Python Documentation: Truth Value Testing](https://www.google.com/search?q=https://docs.python.org/3/library/stdtypes.html%23truth-value-testing)
 * [Python Documentation: Comparisons](https://www.google.com/search?q=https://docs.python.org/3/library/stdtypes.html%23comparisons)
-* [Real Python: Python Conditional Statements](https://www.google.com/search?q=https://realpython.com/python-conditional-statements/)
+* [Real Python: Python Conditional Statements](https://realpython.com/python-conditional-statements/)
 * [GeeksforGeeks](https://www.geeksforgeeks.org/python/conditional-statements-in-python/)
 
 ---
