@@ -213,7 +213,7 @@ Make a list of the numbers from one to one million, and then use a `for` loop to
 
 Make a list of the numbers from one to one million. Use `min()` and `max()` to confirm boundaries, and `sum()` to calculate the total sum.
 
-* **Solution:** [Exercise 4-5: Summing a Million](labs/4-5.summing_one_million.py)
+* **Solution:** [Exercise 4-5: Summing a Million](labs/4-05.summing_one_million.py)
 
 ### Exercise 4-6: Odd Numbers
 
@@ -257,9 +257,9 @@ Use a list comprehension to generate a list of the first 10 cubes.
 
 ## Related Topics
 
-* [Lists Overview](../../03_introducing_list/lists/lists.md) - Fundamentals of list data structures
-* [Looping Through an Entire List](../looping_through_an_entire_list/looping_through_an_entire_list.md) - Iterating through list items with `for` loops
-* [Slicing Lists](../working_with_part_of_a_list/slicing_a_list.md) - Working with specific sub-sections of a list
+* [Lists Overview](../../03_introducing_list/lists/lists.md)
+* [Looping Through an Entire List](../looping_through_an_entire_list/looping_through_an_entire_list.md)
+* [Slicing Lists](../working_with_part_of_a_list/slicing_a_list.md)
 
 ---
 
@@ -267,6 +267,7 @@ Use a list comprehension to generate a list of the first 10 cubes.
 
 * [Python Documentation: range Function](https://www.google.com/search?q=https://docs.python.org/3/library/stdtypes.html%23ranges)
 * [Real Python: Python List Comprehensions](https://www.google.com/search?q=https://realpython.com/list-comprehension-python/)
+* **Python Crash Course by Eric Matthes**
 
 ---
 
