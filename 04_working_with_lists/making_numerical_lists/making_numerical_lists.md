@@ -44,7 +44,7 @@ for value in range(1, 5):
 ```
 
 **How It Works:**
-Python starts counting at `1` and stops when it reaches `5`. Because it stops at the second value, the end value (`5`) is never included in the output.
+Python starts counting at `1` and stops when it reaches `5`. Because it stops at the second value, the end value (`5`) is never included in the output. Like that, **value = 1 to value < 5**.
 
 To include the number `5`, adjust the end argument to `6`:
 
