@@ -21,7 +21,11 @@ This guide covers:
 3. [Adding & Modifying Key-Value Pairs](#adding--modifying-key-value-pairs)
 4. [Removing Key-Value Pairs](#removing-key-value-pairs)
 5. [Dictionaries of Similar Objects](#dictionaries-of-similar-objects)
-6. [Exercises](#exercises)
+6. [Common Mistakes](#common-mistakes)
+7. [Exercises](#exercises)
+8. [Quick References](#quick-references)
+9. [Related Topics](#related-topics)
+10. [Key Takeaways](#key-takeaways)
 
 ---
 
@@ -33,7 +37,6 @@ In Python, a dictionary is wrapped in curly braces `{}` containing a series of *
 
 ```python
 alien_0 = {'color': 'green', 'points': 5}
-
 ```
 
 * **Key:** `'color'` $\rightarrow$ **Value:** `'green'`
@@ -58,7 +61,7 @@ print(f"You just earned {new_points} points!")
 
 **Output:**
 
-```
+```text
 green
 You just earned 5 points!
 ```
@@ -82,7 +85,7 @@ print(alien_0)
 
 **Output:**
 
-```python
+```text
 {'color': 'green', 'points': 5, 'x_position': 0, 'y_position': 25}
 ```
 
@@ -124,7 +127,6 @@ print(f"New x-position: {alien_0['x_position']}")
 ```
 
 **Output:**
-
 ```
 New x-position: 2
 ```
@@ -145,7 +147,6 @@ print(alien_0)
 ```
 
 **Output:**
-
 ```python
 {'color': 'green'}
 ```
@@ -173,10 +174,19 @@ print(f"Sarah's favorite language is {sarah_lang}.")
 ```
 
 **Output:**
-
-```
+```text
 Sarah's favorite language is C.
 ```
+
+---
+
+## Common Mistakes
+
+* **Asking for a key that doesn't exist:** Trying to access a key that isn't in the dictionary (like `alien_0['speed']` when `'speed'` hasn't been added) will crash your code with a `KeyError`.
+* **Using `=` instead of `:` inside a dictionary:** Key-value pairs must be separated by a colon (`'color': 'green'`), not an equal sign.
+* **Forgetting commas between pairs:** Every key-value pair needs a comma after it. Leaving one out will cause a `SyntaxError`.
+* **Forgetting quotes around string keys:** Writing `alien_0[color]` instead of `alien_0['color']` makes Python look for a variable named `color` instead of the key `'color'`.
+* **Using `del` by mistake:** Just like with lists, `del` removes a key-value pair permanently—once it's deleted, you cannot get it back.
 
 ---
 
@@ -188,31 +198,23 @@ File naming convention: Use descriptive, lowercase names with underscores (e.g.,
 
 Store information about a person (first name, last name, age, city) in a dictionary and print each piece of information.
 
-```python
-person = {
-    'first_name': 'John',
-    'last_name': 'Doe',
-    'age': 28,
-    'city': 'New York'
-}
-
-print(person['first_name'])
-print(person['last_name'])
-print(person['age'])
-print(person['city'])
-```
+* **Solution:** [Exercise 6-1: Person](labs/6-01.person.py)
 
 ### Exercise 6-2: Favorite Numbers
 
 Store five people's names as keys and their favorite numbers as values. Print each person's name and their number.
 
+* **Solution:** [Exercise 6-2: Favorite Numbers](labs/6-02.favorite_numbers.py)
+
 ### Exercise 6-3: Glossary
 
 Create a programming glossary using a dictionary. Store 5 terms as keys and their definitions as values, then print them formatted neatly with newlines (`\n`).
 
+* **Solution:** [Exercise 6-3: Glossary](labs/6-03.glossary.py)
+
 ---
 
-## Quick Reference
+## Quick References
 
 | Action | Syntax Example | Result |
 | --- | --- | --- |
@@ -226,9 +228,9 @@ Create a programming glossary using a dictionary. Store 5 terms as keys and thei
 
 ## Related Topics
 
-- [Lists](../nesting/nesting.md) - Learn about ordered, mutable sequences
-- [If Statements](../../05_if_statements/if_statements/if_statements.md) - Learn how to execute conditional blocks of code
-- [Looping through Dictionaries](../looping_through_a_dictionary/looping_through_a_dictionary.md) - Learn how to iterate through keys, values, and items
+- [Lists](../nesting/nesting.md)
+- [If Statements](../../05_if_statements/if_statements/if_statements.md)
+- [Looping through Dictionaries](../looping_through_a_dictionary/looping_through_a_dictionary.md)
 
 ---
 
@@ -237,4 +239,15 @@ Create a programming glossary using a dictionary. Store 5 terms as keys and thei
 - [Python Official Documentation: Dictionaries](https://docs.python.org/3/tutorial/datastructures.html#dictionaries)
 - [Real Python: Python Dictionaries](https://realpython.com/python-dicts/)
 
-*Last Updated: 2026-09-14*
+---
+
+## Key Takeaways
+
+* **Dictionaries store key-value pairs:** Wrapped in curly braces `{}`, they connect a unique key (like `'color'`) to a value (like `'green'`), making it easy to look up related information.
+* **Look up values with square brackets:** Use `dictionary[key]` to quickly pull out the value linked to that key.
+* **Add and update anytime:** Dictionaries are flexible—you can start with an empty one (`{}`), add new pairs (`alien_0['x'] = 0`), or change existing values (`alien_0['color'] = 'yellow'`) whenever needed.
+* **Format big dictionaries across multiple lines:** When storing lots of similar items (like poll results), put each key-value pair on its own line with a comma at the end to keep your code clean and easy to read.
+
+---
+
+*Last Updated: December 13, 2026*
