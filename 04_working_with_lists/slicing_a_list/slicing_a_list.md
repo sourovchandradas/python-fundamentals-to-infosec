@@ -21,7 +21,7 @@ This guide covers:
 5. [Exercises](#exercises)
 6. [Quick References](#quick-references)
 7. [Related Topics](#related-topics)
-8. [Additional Topics](#additional-topics)
+8. [Additional Resources](#additional-resources)
 9. [Key Takeaways](#key-takeaways)
 
 ---
