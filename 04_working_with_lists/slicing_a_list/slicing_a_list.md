@@ -264,7 +264,7 @@ Choose a version of `foods.py` and write two `for` loops to print each list of f
 
 ## Additional Resources
 
-* [Python Documentation](https://www.google.com/search?q=https://docs.python.org/3/library/stdtypes.html%23common-sequence-operations)
+* [GeeksforGeeks](https://www.geeksforgeeks.org/python/python-list-slicing/)
 * [Real Python: Python Lists and Slicing](https://www.google.com/search?q=https://realpython.com/python-lists-tuples/%23list-slicing)
 * **Python Crash Course by Eric Matthes**
 
