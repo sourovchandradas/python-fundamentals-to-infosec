@@ -18,7 +18,12 @@ This guide covers:
 2. [Looping Through All Keys](#looping-through-all-keys)
 3. [Looping Through Keys in Order](#looping-through-keys-in-order)
 4. [Looping Through All Values](#looping-through-all-values)
-5. [Exercises](#exercises)
+5. [Common Mistakes](#common-mistakes)
+6. [Exercises](#exercises)
+7. [Quick References](#quick-references)
+8. [Related Topics](#related-topics)
+9. [Additional Resources](#additional-resources)
+10. [Key Takeaways](#key-takeaways)
 
 ---
 
@@ -41,7 +46,6 @@ for key, value in user_0.items():
 ```
 
 **Output:**
-
 ```text
 Key: username
 Value: sourav
@@ -70,7 +74,6 @@ for name, language in favorite_languages.items():
 ```
 
 **Output:**
-
 ```text
 Jen's favorite language is Python.
 Sarah's favorite language is C.
@@ -130,7 +133,6 @@ for name in favorite_languages.keys():
 ```
 
 **Output:**
-
 ```text
 Jen
 Sarah
@@ -150,7 +152,6 @@ if 'erin' not in favorite_languages.keys():
 ```
 
 **Output:**
-
 ```text
 Erin, please take our poll!
 ```
@@ -176,7 +177,6 @@ for name in sorted(favorite_languages.keys()):
 ```
 
 **Output:**
-
 ```text
 Edward, thank you for taking the poll.
 Jen, thank you for taking the poll.
@@ -206,7 +206,6 @@ for language in favorite_languages.values():
 ```
 
 **Output:**
-
 ```text
 The following languages have been mentioned:
 Python
@@ -233,13 +232,21 @@ for language in set(favorite_languages.values()):
 ```
 
 **Output:**
-
 ```text
 The following languages have been mentioned:
 Python
 C
 Ruby
 ```
+
+---
+
+## Common Mistakes
+
+* **Forgetting `.items()` when using two variables:** Writing `for key, value in user_0:` without `.items()` will crash your code with a `ValueError`. You must use `user_0.items()` whenever you want both the key and the value.
+* **Forgetting the parentheses `()`:** `.items()`, `.keys()`, and `.values()` are methods, so they always need empty parentheses at the end. Leaving them off (like `user_0.items`) will cause a `TypeError`.
+* **Expecting `.values()` to skip duplicates:** Calling `.values()` prints every value, even if the same one appears multiple times. Wrap it in `set()` (like `set(favorite_languages.values())`) if you only want unique values.
+* **Using two variables with `.keys()` or `.values()`:** Those methods only give you one item at a time. Using `for k, v in my_dict.keys():` will cause an error—use just one variable.
 
 ---
 
@@ -251,6 +258,8 @@ File naming convention: Use descriptive, lowercase names with underscores (e.g.,
 
 Now that you know how to loop through a dictionary, clean up the code from Exercise 6-3 by replacing your series of `print()` statements with a loop that runs through the dictionary's keys and values. When you're sure that your loop works, add five more Python terms to your glossary. When you run your program again, these new words and meanings should automatically be included in the output.
 
+* **Solution:** [Exercise 6-4: Glossary 2](labs/6-03.glossary.py)
+
 ### Exercise 6-5: Rivers
 
 Make a dictionary containing three major rivers and the country each river runs through (e.g., `'nile': 'egypt'`).
@@ -259,16 +268,18 @@ Make a dictionary containing three major rivers and the country each river runs 
 * Use a loop to print the name of each river included in the dictionary.
 * Use a loop to print the name of each country included in the dictionary.
 
-### Exercise 6-6: Polling
+* **Solution:** [Exercise 6-5: Rivers](labs/6-05.rivers.py)
 
-Use the code in `favorite_languages.py`.
+### Exercise 6-6: Polling
 
 * Make a list of people who should take the favorite languages poll. Include some names that are already in the dictionary and some that are not.
 * Loop through the list of people who should take the poll. If they have already taken the poll, print a message thanking them for responding. If they have not yet taken the poll, print a message inviting them to take the poll.
 
+* **Solution:** [Exercise 6-6: Polling](labs/6-06.polling.py)
+
 ---
 
-## Quick Reference
+## Quick References
 
 | Concept | Example Syntax | Description |
 | --- | --- | --- |
@@ -282,10 +293,9 @@ Use the code in `favorite_languages.py`.
 
 ## Related Topics
 
-* [Working with dictionaries](../working_with_dictionaries/working_with_dictionaries.md) - Basic key-value pair creation and access
-* [Nesting](../nesting/nesting.md) - Storing dictionaries inside lists and dictionaries
-* [Introducing while loops](../../07_user_input_and_while_loops/introducing_while_loops/introducing_while_loops.md) - Automating repetition based on user
-  input
+* [Working with dictionaries](../working_with_dictionaries/working_with_dictionaries.md)
+* [Nesting](../nesting/nesting.md)
+* [Introducing while loops](../../07_user_input_and_while_loops/introducing_while_loops/introducing_while_loops.md)
 
 ---
 
@@ -296,4 +306,13 @@ Use the code in `favorite_languages.py`.
 
 ---
 
-*Last Updated: 30th September, 2026*
+## Key Takeaways
+
+* **Loop through both with `.items()`:** Use `for key, value in dictionary.items():` when you need both the key and its value, and pick clear variable names (like `name, language`) so your code reads easily.
+* **Keys are the default:** Writing `for name in favorite_languages:` does the exact same thing as `for name in favorite_languages.keys():`—Python loops through keys automatically.
+* **Sort keys with `sorted()`:** Wrap `sorted()` around `dictionary.keys()` whenever you want to loop through your dictionary in alphabetical or numerical order.
+* **Get unique values with `set()`:** Use `.values()` when you only care about the values, and wrap it in `set()` to automatically remove any repeated items.
+
+---
+
+*Last Updated: December 13, 2026*
