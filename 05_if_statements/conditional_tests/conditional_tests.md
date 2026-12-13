@@ -7,32 +7,6 @@ At the heart of every `if` statement is an expression that can be evaluated as e
 - If a conditional test evaluates to **`True`**, Python executes the code following the `if` statement.
 - If the test evaluates to **`False`**, Python ignores the code following the `if` statement.
 - Architectural Flow: Conditional Test Execution
-
-                                         +---------------------------------------+
-                                         |       Evaluate Expression             |
-                                         +---------------------------------------+
-                                                             |
-                                                             v
-                                                 /-----------------------\
-                                                /     Is Test Result      \
-                                               <      True or False?      >
-                                                \                         /
-                                                 \-----------------------/
-                                                     /               \
-                                           True     /                 \     False
-                                                   /                   \
-                                                  v                     v
-                                    +-----------------------+   +-----------------------+
-                                    | Execute Indented Block|   | Bypasses/Skips Block  |
-                                    +-----------------------+   +-----------------------+
-                                                   |                     |
-                                                   +----------+----------+
-                                                              |
-                                                              v
-                                                  +----------------------+
-                                                  | Continue Execution   |
-                                                  +----------------------+
-
   
 This guide covers:
 - **Checking for Equality & Case Sensitivity** - comparing values with `==` and normalizing strings with `.lower()`
@@ -53,8 +27,12 @@ This guide covers:
 6. [Checking Whether a Value Is in a List](#checking-whether-a-value-is-in-a-list)
 7. [Checking Whether a Value Is Not in a List](#checking-whether-a-value-is-not-in-a-list)
 8. [Boolean Expressions](#boolean-expressions)
-9. [Exercises](#exercises)
-10. [Quick Reference](#quick-reference)
+9. [Common Mistakes](#common-mistakes)
+10. [Exercises](#exercises)
+11. [Quick References](#quick-references)
+12. [Related Topics](#related-topics)
+13. [Additional Resources](#additional-resources)
+14. [Key Takeaways](#key-takeaways)
 
 ---
 
@@ -314,7 +292,7 @@ This technique allows you to define a list of essential values and easily verify
 
 To test if a value does **not** appear in a list, combine the keywords **`not in`**.
 
-### Example Script: `banned_users.py`
+### Example Script:
 
 Checking if a user is banned before allowing them to post a forum comment:
 
@@ -351,6 +329,10 @@ Boolean flags provide an efficient way to monitor program states (such as whethe
 
 ---
 
+## Common Mistakes
+
+---
+
 ## Exercises
 
 File naming standard: Use descriptive, lowercase snake_case names (e.g., `conditional_tests.py`).
@@ -359,22 +341,11 @@ File naming standard: Use descriptive, lowercase snake_case names (e.g., `condit
 
 Write a series of conditional tests. Print a statement describing each test and your prediction for the results of each test.
 
-Your code should follow this structure:
-
-```python
-car = 'mercedes-benz'
-print("Is car == 'mercedes-benz'? I predict True.")
-print(car == 'mercedes-benz')
-
-print("\nIs car == 'nissan'? I predict False.")
-print(car == 'nissan')
-
-```
-
 **Requirements:**
-
 * Look closely at your results and understand why each line evaluates to `True` or `False`.
 * Create at least 10 tests (at least 5 evaluating to `True` and 5 evaluating to `False`).
+
+* **Solution:** [Exercise 5-1: Conditional Tests](labs/5-01.conditional_test.py)
 
 ### Exercise 5-2: More Conditional Tests
 
@@ -386,19 +357,16 @@ You don't have to limit your tests to 10. Write more tests and add them to `cond
 * Equality (`==`) and inequality (`!=`)
 * Greater than (`>`) and less than (`<`)
 * Greater than or equal to (`>=`) and less than or equal to (`<=`)
-
-
 4. **Tests using logical keywords**:
 * The `and` keyword
 * The `or` keyword
-
-
 5. **Test whether an item is in a list** using `in`
 6. **Test whether an item is not in a list** using `not in`
 
+* **Solution:** [Exercise 5-2: More Conditional Tests](labs/5-02.more_conditional_tests.py)
 ---
 
-## Quick Reference
+## Quick References
 
 | Operator / Keyword | Description | Code Example | Evaluates To |
 | --- | --- | --- | --- |
@@ -416,9 +384,9 @@ You don't have to limit your tests to 10. Write more tests and add them to `cond
 
 ## Related Topics
 
-* [Making Numerical Lists](../../04_working_with_lists/making_numerical_lists/making_numerical_lists.md) - Using range() and working with numbers in loops
-* [Tuples](../tuples/tuples.md) - Immutable sequence structures and membership testing
-* [If Statements](../if_statements/if_statements.md) - Implementing `if-else` and `if-elif-else` control flow blocks
+* [Making Numerical Lists](../../04_working_with_lists/making_numerical_lists/making_numerical_lists.md)
+* [Tuples](../tuples/tuples.md)
+* [If Statements](../if_statements/if_statements.md)
 
 ---
 
@@ -427,7 +395,8 @@ You don't have to limit your tests to 10. Write more tests and add them to `cond
 * [Python Documentation: Truth Value Testing](https://www.google.com/search?q=https://docs.python.org/3/library/stdtypes.html%23truth-value-testing)
 * [Python Documentation: Comparisons](https://www.google.com/search?q=https://docs.python.org/3/library/stdtypes.html%23comparisons)
 * [Real Python: Python Conditional Statements](https://www.google.com/search?q=https://realpython.com/python-conditional-statements/)
+* [GeeksforGeeks](https://www.geeksforgeeks.org/python/conditional-statements-in-python/)
 
 ---
 
-*Last Updated: 10th September, 2026*
+*Last Updated: December 13, 2026*
