@@ -28,7 +28,7 @@ This guide covers:
 6. [Quick Reference](#quick-reference)
 7. [Related Topics](#related-topics)
 8. [Additional Resources](#additional-resources)
-9. [Last Modified](#last-modified)
+9. [Key Takeaways](#key-takeaways)
 
 ---
 
@@ -347,12 +347,6 @@ Without nesting, it would be much harder to organize and access complex data eff
 
 ---
 
-## Last Modified
-
-**October 2, 2024**
-
----
-
 ## Key Takeaways
 
 - Nesting means placing one collection inside another.
@@ -360,3 +354,8 @@ Without nesting, it would be much harder to organize and access complex data eff
 - A list inside a dictionary stores multiple values under one key.
 - A dictionary inside a dictionary stores structured, hierarchical data.
 - Nesting is a core skill for real-world Python programming.
+
+---
+
+*Last Updated: December 13, 2026*
+
