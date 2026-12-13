@@ -213,7 +213,7 @@ Make a list of the numbers from one to one million, and then use a `for` loop to
 
 Make a list of the numbers from one to one million. Use `min()` and `max()` to confirm boundaries, and `sum()` to calculate the total sum.
 
-* **Solution:** [Exercise 4-5: Summing a Million](labs/4-05.summing_one_million.py)
+* **Solution:** [Exercise 4-5: Summing a Million](labs/4-05.summing_a_million.py)
 
 ### Exercise 4-6: Odd Numbers
 
