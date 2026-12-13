@@ -273,7 +273,7 @@ To test for item existence in a list, use the keyword **`in`**:
 ```python
 requested_toppings = ['mushrooms', 'onions', 'pineapple']
 print('mushrooms' in requested_toppings)
-'pepperoni' in requested_toppings
+print('pepperoni' in requested_toppings)
 ```
 
 **Output:**
