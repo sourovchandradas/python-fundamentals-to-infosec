@@ -18,8 +18,12 @@ This guide covers:
 2. [Using `range()` to Make a List of Numbers](#using-range-to-make-a-list-of-numbers)
 3. [Simple Statistics with a List of Numbers](#simple-statistics-with-a-list-of-numbers)
 4. [List Comprehensions](#list-comprehensions)
-5. [Exercises](#exercises)
-6. [Quick Reference](#quick-reference)
+5. [Common Mistakes](#common-mistakes)
+6. [Exercises](#exercises)
+7. [Quick References](#quick-references)
+8. [Related Topics](#related-topics)
+9. [Additional Resources](#additional-resources)
+10. [Key Takeaways](#key-takeaways)
 
 ---
 
@@ -184,6 +188,11 @@ print(squares)
 
 ---
 
+## Common Mistakes
+
+
+----
+
 ## Exercises
 
 File naming convention: Use descriptive, lowercase snake_case names (e.g., `counting_to_twenty.py`)
@@ -192,47 +201,47 @@ File naming convention: Use descriptive, lowercase snake_case names (e.g., `coun
 
 Use a `for` loop to print the numbers from 1 to 20, inclusive.
 
-**Example script:** `counting_to_twenty.py`
+* **Solution:** [Exercise 4-3: Counting to Twenty](labs/4-03.counting_to_twenty.py)
 
 ### Exercise 4-4: One Million
 
 Make a list of the numbers from one to one million, and then use a `for` loop to print the numbers.
 
-**Example script:** `one_million.py`
+* **Solution:** [Exercise 4-4: One Million](labs/4-04.one_million.py)
 
 ### Exercise 4-5: Summing a Million
 
 Make a list of the numbers from one to one million. Use `min()` and `max()` to confirm boundaries, and `sum()` to calculate the total sum.
 
-**Example script:** `summing_a_million.py`
+* **Solution:** [Exercise 4-5: Summing a Million](labs/4-5.summing_one_million.py)
 
 ### Exercise 4-6: Odd Numbers
 
 Use the third argument of `range()` to make a list of odd numbers from 1 to 20. Use a `for` loop to print each number.
 
-**Example script:** `odd_numbers.py`
+* **Solution:** [Exercise 4-6: Odd Numbers](labs/4-6.odd_numbers.py)
 
 ### Exercise 4-7: Threes
 
 Make a list of the multiples of 3 from 3 to 30. Use a `for` loop to print the numbers in your list.
 
-**Example script:** `threes.py`
+* **Solution:** [Exercise 4-7: Threes](labs/4-07.threes.py)
 
 ### Exercise 4-8: Cubes
 
 Make a list of the first 10 cubes (1 through 10), and use a `for` loop to print each value.
 
-**Example script:** `cubes.py`
+* **Solution:** [Exercise 4-8: Cubes](labs/4-08.cubes.py)
 
 ### Exercise 4-9: Cube Comprehension
 
 Use a list comprehension to generate a list of the first 10 cubes.
 
-**Example script:** `cube_comprehension.py`
+* **Solution:** [Exercise 4-9: Cube Comprehension](labs/4-09.cube_comprehension.py)
 
 ---
 
-## Quick Reference
+## Quick References
 
 | Concept | Syntax Example | Behavior |
 | --- | --- | --- |
@@ -261,4 +270,9 @@ Use a list comprehension to generate a list of the first 10 cubes.
 
 ---
 
-*Last Updated: 8th September, 2026*
+## Key Takeaways
+
+
+---
+
+*Last Updated: December 13, 2026*
