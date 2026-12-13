@@ -228,7 +228,7 @@ Create a programming glossary using a dictionary. Store 5 terms as keys and thei
 
 ## Related Topics
 
-- [Lists](../nesting/nesting.md)
+- [Nesting](../nesting/nesting.md)
 - [If Statements](../../05_if_statements/if_statements/if_statements.md)
 - [Looping through Dictionaries](../looping_through_a_dictionary/looping_through_a_dictionary.md)
 
