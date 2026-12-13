@@ -17,8 +17,12 @@ This guide covers:
 1. [Defining a Tuple](#defining-a-tuple)
 2. [Looping Through All Values in a Tuple](#looping-through-all-values-in-a-tuple)
 3. [Writing Over a Tuple](#writing-over-a-tuple)
-4. [Exercises](#exercises)
-5. [Quick Reference](#quick-reference)
+4. [Common Mistakes](#common-mistakes)
+5. [Exercises](#exercises)
+6. [Quick References](#quick-references)
+7. [Related Topics](#related-topics)
+8. [Additional Resources](#additional-resources)
+9. [Key Takeaways](#key-takeaways)
 
 ---
 
@@ -130,6 +134,15 @@ Modified dimensions:
 
 ---
 
+## Common Mistakes
+
+* **Trying to change a single item:** Unlike lists, you cannot update one value inside a tuple (like `dimensions[0] = 100`). Doing this will crash your code with a `TypeError`.
+* **Forgetting the comma in a one-item tuple:** Writing `my_tuple = (3)` just creates a normal number, not a tuple. You must add a trailing comma—like `my_tuple = (3,)`—so Python knows it is a tuple.
+* **Using square brackets `[]` instead of parentheses `()`:** Using `[]` creates a changeable list, not a tuple. Always use `()` when you want your data to stay locked.
+* **Thinking a tuple variable can never be updated:** While you can't edit individual items inside a tuple, you *can* replace the entire tuple by assigning a brand-new one to the same variable name.
+
+---
+
 ## Exercises
 
 File naming convention: Use descriptive, lowercase snake_case names (e.g., `buffet.py`)
@@ -142,11 +155,11 @@ A buffet-style restaurant offers only five basic foods. Store them in a tuple an
 2. Attempt to modify one item to verify that Python raises an assignment error.
 3. Rewrite the tuple variable with a revised menu (replacing two items) and print the new menu items using a `for` loop.
 
-**Example script:** `buffet.py`
+* **Solution:** [Exercise 4-13: Buffet](labs/4-13.buffet.py)
 
 ---
 
-## Quick Reference
+## Quick References
 
 | Concept | Syntax Example | Behavior |
 | --- | --- | --- |
@@ -160,9 +173,9 @@ A buffet-style restaurant offers only five basic foods. Store them in a tuple an
 
 ## Related Topics
 
-* [Introducing Lists](../../03_introducing_list/lists/lists.md) - Working with mutable list collections
-* [Looping Through Lists](../looping_through_an_entire_list/looping_through_an_entire_list.md) - Standard `for` loop iteration syntax
-* [Slicing Lists](../slicing_a_list/slicing_a_list.md) - Sub-section extraction and independent list copying
+* [Introducing Lists](../../03_introducing_list/lists/lists.md)
+* [Looping Through Lists](../looping_through_an_entire_list/looping_through_an_entire_list.md)
+* [Slicing Lists](../slicing_a_list/slicing_a_list.md)
 
 ---
 
@@ -170,7 +183,17 @@ A buffet-style restaurant offers only five basic foods. Store them in a tuple an
 
 * [Python Documentation: Tuples and Sequences](https://www.google.com/search?q=https://docs.python.org/3/tutorial/datastructures.html%23tuples-and-sequences)
 * [Real Python: Understanding Tuples in Python](https://www.google.com/search?q=https://realpython.com/python-lists-tuples/%23python-tuples)
+* **Python Crash Course by Eric Matthes**
 
 ---
 
-*Last Updated: 9th September, 2026*
+## Key Takeaways
+
+* **Tuples are locked lists:** A tuple works just like a list (you can access items by index and loop through them), except its values cannot be changed once created.
+* **Use parentheses `()`:** Define tuples with parentheses instead of square brackets, and remember to add a comma if there is only one item inside (`(3,)`).
+* **Overwrite to update:** If you need to change the values in a tuple, simply redefine the entire variable with a new tuple (e.g., `dimensions = (400, 100)`).
+* **Choose tuples for fixed data:** Use tuples for values that should stay constant throughout your program—like screen sizes, coordinates, or fixed settings—so they don't get changed by accident.
+
+---
+
+*Last Updated: December 13, 2026*
