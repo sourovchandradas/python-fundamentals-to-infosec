@@ -30,7 +30,7 @@ This guide covers:
 8. [Exercises](#exercises)
 9. [Quick References](#quick-references)
 10. [Related Topics](#related-topics)
-11. [Additional Topics](#additional-topics)
+11. [Additional Resources](#additional-Resources)
 12. [Key Takeaways](#key-takeaways)
 
 ---
