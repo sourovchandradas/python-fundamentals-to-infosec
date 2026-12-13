@@ -219,7 +219,7 @@ Make a list of the numbers from one to one million. Use `min()` and `max()` to c
 
 Use the third argument of `range()` to make a list of odd numbers from 1 to 20. Use a `for` loop to print each number.
 
-* **Solution:** [Exercise 4-6: Odd Numbers](labs/4-6.odd_numbers.py)
+* **Solution:** [Exercise 4-6: Odd Numbers](labs/4-06.odd_numbers.py)
 
 ### Exercise 4-7: Threes
 
