@@ -315,7 +315,7 @@ Write an `if-elif-else` chain that determines a person's stage of life. Set a va
 - If the person is at least 20 years old but less than 65, print a message that the person is an adult.
 - If the person is age 65 or older, print a message that the person is an elder.
 
-* **Solution:** [Exercise 5-6: Stages of Life](labs/5-06.stage_of_life.py)
+* **Solution:** [Exercise 5-6: Stages of Life](labs/5-06.stages_of_life.py)
 
 ### Exercise 5-7: Favorite Fruit
 Make a list of your favorite fruits, and then write a series of independent `if` statements that check for certain fruits in your list.
