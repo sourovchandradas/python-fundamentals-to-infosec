@@ -79,6 +79,7 @@ print(numbers)
 ```text
 [1, 2, 3, 4, 5]
 ```
+**How It Works:** The **numbers** variable store list range in between `1 to 6`. Here **numbers** list store **1 to 6 - 1 = 5**.  
 
 ### Passing a Step Size
 
@@ -94,6 +95,7 @@ print(even_numbers)
 ```text
 [2, 4, 6, 8, 10]
 ```
+**How It Works:** Here, first `2` is the starting element, `11` is the end target, and second `2` is the element that is the **difference** in between every element that is print.
 
 ### Building Lists with Loops
 
