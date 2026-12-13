@@ -173,7 +173,7 @@ if answer != 94:
 That is not the correct answer. Please try again!
 ```
 
-Because `answer` (`17`) is not equal to `42`, the test passes (`True`) and the indented block executes.
+Because `answer` (`20`) is not equal to `94`, the test passes (`True`) and the indented block executes.
 
 ### Mathematical Comparisons
 
