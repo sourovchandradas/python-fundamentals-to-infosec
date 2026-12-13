@@ -127,6 +127,8 @@ print(squares)
 [1, 4, 9, 16, 25, 36, 49, 64, 81, 100]
 ```
 
+**How It Works:** Here, **(value ** 2)** means that value is square. And then, the result of square is `append` to the `squares` list. 
+
 ---
 
 ## Simple Statistics with a List of Numbers
@@ -148,6 +150,11 @@ Minimum: 0
 Maximum: 9
 Total Sum: 45
 ```
+
+**How It Works:** 
+* The `min(digits)` take the minimum digit of the `digits` list.
+* The `max(digits)` take the maximum digit of the `digits` list.
+* The `sum(digits)` make the total sum the of the `digits` list all element.
 
 ---
 
