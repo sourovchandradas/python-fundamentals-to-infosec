@@ -190,8 +190,12 @@ print(squares)
 
 ## Common Mistakes
 
+* **The off-by-one error with `range()`:** Expecting `range(1, 5)` to include `5`. Python always stops one number *before* the second value, so you need `range(1, 6)` to get `1` through `5`.
+* **Forgetting `list()` around `range()`:** Writing `numbers = range(1, 6)` does not give you a regular list. You must wrap it like `list(range(1, 6))` to actually store the numbers in a list.
+* **Putting a colon (`:`) in a list comprehension:** Normal `for` loops require a colon at the end, but list comprehensions do not. Adding one (like `[x**2 for x in range(1, 6):]`) will cause a `SyntaxError`.
+* **Using `min()`, `max()`, or `sum()` on text:** These math functions only work on numbers. If your list mixes numbers with strings (text), Python will crash with a `TypeError`.
 
-----
+---
 
 ## Exercises
 
@@ -257,9 +261,9 @@ Use a list comprehension to generate a list of the first 10 cubes.
 
 ## Related Topics
 
-* [Lists Overview](../../03_introducing_list/lists/lists.md)
+* [Lists](../../03_introducing_list/lists/lists.md)
 * [Looping Through an Entire List](../looping_through_an_entire_list/looping_through_an_entire_list.md)
-* [Slicing Lists](../working_with_part_of_a_list/slicing_a_list.md)
+* [Slicing Lists](../slicing_a_list/slicing_a_list.md)
 
 ---
 
@@ -273,6 +277,10 @@ Use a list comprehension to generate a list of the first 10 cubes.
 
 ## Key Takeaways
 
+* **`range()` stops one number early:** Always set your end number one higher than the last number you actually want to include.
+* **Build number lists quickly:** Wrap `range()` inside `list()` to create a list of numbers in one line, and add a third number (step size) to skip values—like `list(range(2, 11, 2))` for even numbers.
+* **Instant math with built-in functions:** Use `min()`, `max()`, and `sum()` to quickly find the smallest value, largest value, and total sum of any numerical list.
+* **One-line lists with list comprehensions:** You can combine a `for` loop and a calculation into a single clean line—like `[value ** 2 for value in range(1, 11)]`—instead of writing a multi-line loop with `.append()`.
 
 ---
 
