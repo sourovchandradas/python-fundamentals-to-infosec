@@ -342,7 +342,6 @@ Make a list of your favorite fruits, and then write a series of independent `if`
 
 * [Conditional Tests in Python](../conditional_tests/conditional_tests.md)
 * [Using if Statements with Lists](../if_statements_with_lists/if_statements_with_lists.md)
-* [Styling Your Code](../../04_working_with_lists/styling_code/styling_code.md)
 
 ---
 
