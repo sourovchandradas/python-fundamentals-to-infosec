@@ -117,8 +117,6 @@ Websites enforce data validation rules using this exact pattern to ensure unique
 
 When you want to determine whether two values are **not equal**, combine an exclamation point and an equal sign (`!=`). The exclamation point (`!`) represents **not**, as it does across many programming languages.
 
-### Example Script: `toppings.py`
-
 ```python
 requested_topping = 'mushrooms'
 
