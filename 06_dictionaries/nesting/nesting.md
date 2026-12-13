@@ -303,7 +303,7 @@ Use one of the example programs from this chapter and extend it by adding more k
 
 ---
 
-## Quick Reference
+## Quick References
 
 | Structure | Example | Common Use |
 | --- | --- | --- |
@@ -315,26 +315,7 @@ Use one of the example programs from this chapter and extend it by adding more k
 
 ## Related Topics
 
-- Dictionaries
-- Lists
-- Loops
-- Conditionals
-- Functions
-- JSON data handling
 
----
-
-## Why This Matters
-
-Nesting is important because real-world data is often not flat. Most applications store data in structured ways, such as:
-
-- user profiles
-- shopping carts
-- product lists
-- medical records
-- employee databases
-
-Without nesting, it would be much harder to organize and access complex data efficiently.
 
 ---
 
@@ -343,7 +324,7 @@ Without nesting, it would be much harder to organize and access complex data eff
 - [Python Official Documentation: Dictionaries](https://docs.python.org/3/tutorial/datastructures.html#dictionaries)
 - [Python Official Documentation: Lists](https://docs.python.org/3/library/stdtypes.html#common-sequence-operations)
 - [Real Python: Dictionaries](https://realpython.com/python-dicts/)
-- [Python Crash Course by Eric Matthes](https://nostarch.com/pythoncrashcourse2e)
+- **Python Crash Course by Eric Matthes**
 
 ---
 
