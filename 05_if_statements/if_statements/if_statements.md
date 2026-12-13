@@ -9,36 +9,6 @@ When you understand conditional tests, you can start writing **`if` statements**
 - **`if-elif-else` Chain**: Evaluates multiple mutually exclusive conditions in sequential order.
 - **Independent `if` Statements**: Evaluates multiple non-exclusive conditions where more than one can be `True`.
 
-### Architectural Flow: Decision Structure Execution
-
-```text
-                                   +---------------------------------------+
-                                   |       Evaluate Conditional Test       |
-                                   +---------------------------------------+
-                                                       |
-                                                       v
-                                            /---------------------\
-                                           /     Is Condition      \
-                                          <      True or False?     >
-                                           \                       /
-                                            \---------------------/
-                                               /               \
-                                        True  /                 \  False
-                                             /                   \
-                                            v                     v
-                                 +--------------------+   +--------------------+
-                                 |  Execute Indented  |   | Skip Block / Check |
-                                 |   Code Block(s)    |   |  Next elif / else  |
-                                 +--------------------+   +--------------------+
-                                            |                     |
-                                            +----------+----------+
-                                                       |
-                                                       v
-                                            +----------------------+
-                                            | Continue Execution   |
-                                            +----------------------+
-```
-
 This guide covers:
 - **Simple `if` Statements** - single condition testing and block indentation rules
 - **`if-else` Statements** - handling two mutually exclusive branches
@@ -56,8 +26,12 @@ This guide covers:
 4. [Using Multiple elif Blocks](#using-multiple-elif-blocks)
 5. [Omitting the else Block](#omitting-the-else-block)
 6. [Testing Multiple Conditions](#testing-multiple-conditions)
-7. [Exercises](#exercises)
-8. [Quick Reference](#quick-reference)
+7. [Common Mistakes](#common-mistakes)
+8. [Exercises](#exercises)
+9. [Quick References](#quick-references)
+10. [Related Topics](#related-topics)
+11. [Additional Topics](#additional-topics)
+12. [Key Takeaways](#key-takeaways)
 
 ---
 
@@ -71,8 +45,6 @@ if conditional_test:
 ```
 
 If the conditional test evaluates to `True`, Python executes the indented code block. If it evaluates to `False`, Python ignores the block and moves to the next line of code.
-
-### Example Script: `voting.py`
 
 ```python
 age = 19
@@ -137,8 +109,6 @@ Please register to vote as soon as you turn 18!
 ## The if-elif-else Chain
 
 To test more than two possible outcomes, use Python's `if-elif-else` syntax. Python executes tests in sequence until one passes, then executes its block and **skips all remaining tests**.
-
-### Example Script: `amusement_park.py`
 
 Pricing rules:
 - Under age 4: Free ($0)
@@ -301,6 +271,15 @@ Because `'mushrooms'` passes first, Python short-circuits the rest of the chain,
 
 ---
 
+## Common Mistakes
+
+* **Using `elif` when multiple conditions can be `True`:** An `if-elif-else` chain stops as soon as it finds one `True` test and skips the rest. If you want Python to check *every* condition (like adding multiple pizza toppings), use separate `if` statements instead.
+* **Forgetting the colon (`:`):** Every `if`, `elif`, and `else` line must end with a colon. Leaving it out will cause a `SyntaxError`.
+* **Adding a condition to `else`:** `else` is just a catchall and never takes a condition. Writing `else age >= 65:` will crash your code—use `elif age >= 65:` or just `else:`.
+* **Forgetting to indent:** Just like loops, the code inside an `if`, `elif`, or `else` block must be indented so Python knows which lines belong to that condition.
+
+---
+
 ## Exercises
 
 ### Exercise 5-3: Alien Colors #1
@@ -308,11 +287,15 @@ Imagine an alien was just shot down in a game. Create a variable called `alien_c
 - Write an `if` statement to test whether the alien's color is green. If it is, print a message that the player just earned 5 points.
 - Write one version of this program that passes the `if` test and another that fails. (The version that fails will have no output.)
 
+* **Solution:** [Exercise 5-3: Alien Colors #1](labs/5-03.alien_colors_01.py)
+
 ### Exercise 5-4: Alien Colors #2
 Choose a color for an alien as you did in Exercise 5-3, and write an `if-else` chain.
 - If the alien's color is green, print a statement that the player just earned 5 points for shooting the alien.
 - If the alien's color isn't green, print a statement that the player just earned 10 points.
 - Write one version of this program that runs the `if` block and another that runs the `else` block.
+
+* **Solution:** [Exercise 5-4: Alien Colors #2](labs/5-04.alien_colors_02.py)
 
 ### Exercise 5-5: Alien Colors #3
 Turn your `if-else` chain from Exercise 5-4 into an `if-elif-else` chain.
@@ -320,6 +303,8 @@ Turn your `if-else` chain from Exercise 5-4 into an `if-elif-else` chain.
 - If the alien is yellow, print a message that the player earned 10 points.
 - If the alien is red, print a message that the player earned 15 points.
 - Write three versions of this program, making sure each message is printed for the appropriate color alien.
+
+* **Solution:** [Exercise 5-5: Alien Colors #3](labs/5-05.alien_colors_03.py)
 
 ### Exercise 5-6: Stages of Life
 Write an `if-elif-else` chain that determines a person's stage of life. Set a value for the variable `age`, and then:
@@ -330,14 +315,18 @@ Write an `if-elif-else` chain that determines a person's stage of life. Set a va
 - If the person is at least 20 years old but less than 65, print a message that the person is an adult.
 - If the person is age 65 or older, print a message that the person is an elder.
 
+* **Solution:** [Exercise 5-6: Stages of Life](labs/5-06.stage_of_life.py)
+
 ### Exercise 5-7: Favorite Fruit
 Make a list of your favorite fruits, and then write a series of independent `if` statements that check for certain fruits in your list.
 - Make a list of your three favorite fruits and call it `favorite_fruits`.
 - Write five `if` statements. Each should check whether a certain kind of fruit is in your list. If the fruit is in your list, the `if` block should print a statement, such as *You really like bananas!*
 
+* **Solution:** [Exercise 5-7: Favorite Fruit](labs/5-07.favorite_fruit.py)
+
 ---
 
-## Quick Reference
+## Quick References
 
 | Structure | Purpose | Behavior | Best Use Case |
 | --- | --- | --- | --- |
@@ -351,9 +340,9 @@ Make a list of your favorite fruits, and then write a series of independent `if`
 
 ## Related Topics
 
-* [Conditional Tests in Python](../conditional_tests/conditional_tests.md) - Expressions evaluating to `True` or `False`
-* [Using if Statements with Lists](../if_statements_with_lists/if_statements_with_lists.md) - Truthiness, empty lists, and cross-referencing collections
-* [Styling Your Code](../../04_working_with_lists/styling_code/styling_code.md) - PEP 8 indentation guidelines for logical blocks
+* [Conditional Tests in Python](../conditional_tests/conditional_tests.md)
+* [Using if Statements with Lists](../if_statements_with_lists/if_statements_with_lists.md)
+* [Styling Your Code](../../04_working_with_lists/styling_code/styling_code.md)
 
 ---
 
@@ -361,7 +350,15 @@ Make a list of your favorite fruits, and then write a series of independent `if`
 
 * [Python Documentation: Control Flow Tools](https://docs.python.org/3/tutorial/controlflow.html)
 * [Real Python: Conditional Statements in Python](https://realpython.com/python-conditional-statements/)
+* [GeeksforGeeks](https://www.geeksforgeeks.org/python/python-if-else/)
 
 ---
 
-*Last Updated: 11th September, 2026*
+## Key Takeaways
+
+* **Make decisions with `if`:** Use `if` statements to run specific blocks of code only when a condition is `True`.
+* **Pick the right structure:** Use `if-else` for two choices, and `if-elif-else` when you have many choices but only want **one** block to run.
+* **Use separate `if`s for multiple matches:** Whenever more than one condition can be `True` at the same time, write a series of independent `if` statements.
+* **Skip `else` for safer code:** You don't always need an `else` block. Ending with a clear `elif` ensures your code only runs for the exact values you expect.
+
+*Last Updated: December 13, 2026*
