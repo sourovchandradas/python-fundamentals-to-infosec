@@ -360,4 +360,6 @@ Make a list of your favorite fruits, and then write a series of independent `if`
 * **Use separate `if`s for multiple matches:** Whenever more than one condition can be `True` at the same time, write a series of independent `if` statements.
 * **Skip `else` for safer code:** You don't always need an `else` block. Ending with a clear `elif` ensures your code only runs for the exact values you expect.
 
+---
+
 *Last Updated: December 13, 2026*
